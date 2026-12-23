@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/fda07650-8147-4dfd-afff-dfcc1e427e6a
 
 
 
-**Status: complete and open for beta testing.** There is no assembly guide or BOM yet, so you will work from the CAD for now (see [Assembly](#assembly)). Feedback is welcome, especially from anyone running a similar printed-gantry setup.
+**Status: complete and open for beta testing.** The assembly guide and BOM are in [Assembly](#assembly). Feedback is welcome, especially from anyone running a similar printed-gantry setup.
 
 ---
 
@@ -154,7 +154,22 @@ The center of mass analysis is optimized for the ProtoXtruder. Other Sherpa-patt
 
 ## Assembly
 
-There is currently no assembly guide or BOM. Use the CAD files in `CAD/` as the reference for now. A BOM and step-by-step guide are on the roadmap.
+| File | |
+|---|---|
+| [PIRO-AIR assembly guide](Assembly/PIRO-AIR_Assembly_Guide.pdf) | PDF, 14 steps |
+| [ProtoXtruder assembly guide](Assembly/ProtoXtruder_Assembly_Guide.pdf) | PDF, 6 steps |
+| [BOM](Assembly/PIRO-AIR_BOM.xlsx) | Excel, parts and fasteners |
+
+![Overview](images/assembly/overview.png)
+
+| | |
+|---|---|
+| ![Hotend](images/assembly/step-05-hotend.png) | ![Cooling unit](images/assembly/step-08-cooling-unit.png) |
+| ![HX717 board](images/assembly/step-13-hx717-board.png) | ![Cables](images/assembly/step-14-cables.png) |
+
+### BOM
+
+![Parts and fasteners](images/assembly/parts-and-fasteners.png)
 
 <!-- TODO: link CAD, STL and STEP folders once uploaded. -->
 
@@ -172,7 +187,6 @@ There is currently no assembly guide or BOM. Use the CAD files in `CAD/` as the 
 ## Roadmap
 
 - Eddy probe support (Beacon, Cartographer)
-- BOM and assembly guide
 - Z thermal adjust with the load cell: Klipper's `z_thermal_adjust` currently does not work because the load cell is used for Z homing, and setting Z0 with it does not register as a switch trigger the way the module expects.
 
 ---
