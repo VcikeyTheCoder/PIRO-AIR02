@@ -148,7 +148,24 @@ The center of mass analysis is optimized for the ProtoXtruder. Other Sherpa-patt
 | Infill | 20 % |
 | Supports | None required |
 
-<!-- TODO: add layer height, part orientation, and a file list with one row per printed part and its quantity. -->
+### STL files
+
+**[Toolhead](STL/Toolhead)**
+
+| File | Qty |
+|---|---|
+| [Main_Body](STL/Toolhead/Main_Body.stl) | 1 |
+| [Duct](STL/Toolhead/Duct.stl) | 1 |
+| [Fan_Plate](STL/Toolhead/Fan_Plate.stl) | 1 |
+| [Belt_Clip_x2](STL/Toolhead/Belt_Clip_x2.stl) | 2 |
+
+**[ProtoXtruder](STL/ProtoXtruder)** by [nhchiu](https://github.com/nhchiu/VoronMods/tree/main/Extruders/ProtoXtruder) (3 walls, 40 % infill)
+
+| File | Qty |
+|---|---|
+| [Front](STL/ProtoXtruder/Front.stl) | 1 |
+| [Back](STL/ProtoXtruder/Back.stl) | 1 |
+| [Idler_Arm](STL/ProtoXtruder/Idler_Arm.stl) | 1 |
 
 ---
 
@@ -170,8 +187,6 @@ The center of mass analysis is optimized for the ProtoXtruder. Other Sherpa-patt
 ### BOM
 
 ![Parts and fasteners](images/assembly/parts-and-fasteners.png)
-
-<!-- TODO: link CAD, STL and STEP folders once uploaded. -->
 
 ---
 
