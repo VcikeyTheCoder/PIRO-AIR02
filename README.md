@@ -58,7 +58,8 @@ https://github.com/user-attachments/assets/fda07650-8147-4dfd-afff-dfcc1e427e6a
 | **Part cooling fan** | 4028 | |
 | **Hotend cooling fan** | 3010 | |
 | **Rail** | MGN12H | |
-| **Carriage** | Xol carriage clips | |
+| **Gantry** | Voron, [Monolith](STL/Monolith) | |
+| **Carriage** | Xol carriage clips, [Monolith Xol clips](STL/Monolith) (9 mm belts) | |
 | **Printer** | Any printer with the X rail at the front | |
 
 The toolhead has a mounting hole for the load cell amplifier PCB.
@@ -159,6 +160,10 @@ The center of mass analysis is optimized for the ProtoXtruder. Other Sherpa-patt
 | [Fan_Plate](STL/Toolhead/Fan_Plate.stl) | 1 |
 | [Belt_Clip_x2](STL/Toolhead/Belt_Clip_x2.stl) | 2 |
 
+**[Monolith](STL/Monolith)** main body, belt clips and hardware list
+
+![Monolith belt clips](images/monolith-clips.jpg)
+
 **[ProtoXtruder](STL/ProtoXtruder)** by [nhchiu](https://github.com/nhchiu/VoronMods/tree/main/Extruders/ProtoXtruder) (3 walls, 40 % infill)
 
 | File | Qty |
@@ -220,6 +225,7 @@ This build is ready for beta testers. Please open an issue with:
 ## Credits
 
 - **[Xol Toolhead](https://github.com/Armchair-Engineering/Xol-Toolhead)** by Armchair Engineering: the carriage clips used for mounting.
+- **[Xol Carriage for Monolith](https://www.printables.com/model/1639728-xol-carriage-for-monolith-9mm-6mm-maybe-better-red)** by WaschBaer: the Monolith belt clips.
 - **[ProtoXtruder](https://github.com/nhchiu/VoronMods/tree/main/Extruders/ProtoXtruder)** by nhchiu: the primary extruder this toolhead is designed around.
 - **[Sherpa Mini](https://github.com/Annex-Engineering/Sherpa_Mini-Extruder)** by Annex Engineering: the mounting pattern.
 - **[Orion Hex Drive](https://github.com/bythorsthunder/Orion-Hex-Drive)** by bythorsthunder: the duct design.
